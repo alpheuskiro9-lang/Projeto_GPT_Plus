@@ -1,0 +1,81 @@
+
+ ⛅️ wrangler 4.168.0 (update available 4.176.0)
+───────────────────────────────────────────────
+Resource location: remote 
+
+🌀 Executing on remote database oba-doceria-gestao-p4-staging-limpo (97a34cb0-7ddb-4f66-9e91-da089e3cc58f):
+🌀 To execute on your local development database, remove the --remote flag from your wrangler command.
+🚣 Executed 1 command in 0.30ms
+[
+  {
+    "results": [
+      {
+        "entity": "catalogo_itens",
+        "id": "81b187d5-3849-47e3-adcc-8489830f87c7",
+        "version": 2,
+        "updated_at": "2026-12-20 12:50:30",
+        "updated_by": "obadoceria@gmail.com"
+      },
+      {
+        "entity": "catalogo_itens",
+        "id": "a17454e2-f1ff-4d89-b747-31a01440f737",
+        "version": 1,
+        "updated_at": "2026-12-20 11:56:42",
+        "updated_by": "obadoceria@gmail.com"
+      },
+      {
+        "entity": "catalogo_itens",
+        "id": "7e21ff91-3038-40ae-a1ef-13e252a2ac04",
+        "version": 1,
+        "updated_at": "2026-12-20 01:48:55",
+        "updated_by": "obadoceria@gmail.com"
+      },
+      {
+        "entity": "catalogo_itens",
+        "id": "c49d81e5-42dc-4468-9276-07cdffb9cfae",
+        "version": 1,
+        "updated_at": "2026-12-20 01:40:20",
+        "updated_by": "obadoceria@gmail.com"
+      },
+      {
+        "entity": "catalogo_itens",
+        "id": "06764f7d-02f2-4499-acb7-65e350a49c26",
+        "version": 2,
+        "updated_at": "2026-12-20 01:31:45",
+        "updated_by": "obadoceria@gmail.com"
+      },
+      {
+        "entity": "catalogo_itens",
+        "id": "3bf9b7b3-4071-419e-8724-94cabf20b16c",
+        "version": 3,
+        "updated_at": "2026-12-20 01:27:20",
+        "updated_by": "obadoceria@gmail.com"
+      },
+      {
+        "entity": "catalogo_itens",
+        "id": "366048eb-cc6e-4eb6-a45c-3b7447a4fad7",
+        "version": 1,
+        "updated_at": "2026-12-19 21:13:40",
+        "updated_by": "obadoceria@gmail.com"
+      }
+    ],
+    "success": true,
+    "meta": {
+      "served_by": "v3-prod",
+      "served_by_region": "ENAM",
+      "served_by_colo": "MIA",
+      "served_by_primary": true,
+      "timings": {
+        "sql_duration_ms": 0.2994
+      },
+      "duration": 0.2994,
+      "changes": 0,
+      "last_row_id": 0,
+      "changed_db": false,
+      "size_after": 110592,
+      "rows_read": 15,
+      "rows_written": 0,
+      "total_attempts": 1
+    }
+  }
+]

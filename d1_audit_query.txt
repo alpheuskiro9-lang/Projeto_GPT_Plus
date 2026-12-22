@@ -1,0 +1,25 @@
+
+ ⛅️ wrangler 4.168.0
+────────────────────
+Resource location: local 
+
+Use --remote if you want to access the remote instance.
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mProcessing wrangler configuration:[0m
+
+    - No environment found in configuration with name "staging".
+      Before using `--env=staging` there should be an equivalent environment section in the configuration.
+  
+      Consider adding an environment configuration section to the Wrangler configuration file:
+      ```
+      [env.staging]
+      ```
+  
+
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCouldn't find a D1 DB with the name or binding 'oba-doceria-gestao-p4-staging-limpo' in your Wrangler configuration file.[0m
+
+
+🪵  Logs were written to "C:\Users\pc_fa\.wrangler\logs\wrangler-2026-12-20_13-26-41_758.log"
+Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\win\async.c, line 76

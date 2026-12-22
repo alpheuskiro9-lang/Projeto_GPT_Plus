@@ -1,0 +1,32 @@
+wrangler pages functions build [directory]
+
+Compile a folder of Pages Functions into a single Worker
+
+POSITIONALS
+  directory  The directory of Pages Functions  [string] [default: "functions"]
+
+GLOBAL FLAGS
+      --cwd             Run as if Wrangler was started in the specified directory instead of the current working directory  [string]
+      --env-file        Path to an .env file to load - can be specified multiple times - values from earlier files are overridden by values in later files  [array]
+  -h, --help            Show help  [boolean]
+      --install-skills  Install Cloudflare skills for detected AI coding agents before running the command  [boolean] [default: false]
+      --profile         Use a specific auth profile  [string]
+  -v, --version         Show version number  [boolean]
+
+OPTIONS
+      --outfile                                    The location of the output Worker script  [deprecated] [string]
+      --outdir                                     Output directory for the bundled Worker  [string]
+      --output-config-path                         The location for the output config file  [string]
+      --build-metadata-path                        The location for the build metadata file  [string]
+      --project-directory                          The location of the Pages project  [string]
+      --output-routes-path                         The location for the output _routes.json file  [string]
+      --minify                                     Minify the output Worker script  [boolean] [default: false]
+      --sourcemap                                  Generate a sourcemap for the output Worker script  [boolean] [default: false]
+      --fallback-service                           The service to fallback to at the end of the `next` chain. Setting to '' will fallback to the global `fetch`.  [string] [default: "ASSETS"]
+      --watch                                      Watch for changes to the functions and automatically rebuild the Worker script  [boolean] [default: false]
+      --plugin                                     Build a plugin rather than a Worker script  [boolean] [default: false]
+      --build-output-directory                     The directory to output static assets to  [string]
+      --compatibility-date                         Date to use for compatibility checks  [string]
+      --compatibility-flags, --compatibility-flag  Flags to use for compatibility checks  [array]
+      --external                                   A list of module imports to exclude from bundling  [array]
+      --metafile                                   Path to output build metadata from esbuild. If flag is used without a path, defaults to 'bundle-meta.json' inside the directory specified by --outdir.  [string]

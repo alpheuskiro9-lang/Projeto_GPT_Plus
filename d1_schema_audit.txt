@@ -1,0 +1,35 @@
+
+ ⛅️ wrangler 4.168.0 (update available 4.176.0)
+───────────────────────────────────────────────
+Resource location: remote 
+
+🌀 Executing on remote database oba-doceria-gestao-p4-staging-limpo (97a34cb0-7ddb-4f66-9e91-da089e3cc58f):
+🌀 To execute on your local development database, remove the --remote flag from your wrangler command.
+🚣 Executed 1 command in 0.09ms
+[
+  {
+    "results": [
+      {
+        "sql": "CREATE TABLE audit_log (\n  seq INTEGER PRIMARY KEY AUTOINCREMENT,\n  entity TEXT NOT NULL,\n  record_id TEXT NOT NULL,\n  action TEXT NOT NULL,\n  version INTEGER,\n  user_email TEXT NOT NULL,\n  occurred_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  data_json TEXT\n)"
+      }
+    ],
+    "success": true,
+    "meta": {
+      "served_by": "v3-prod",
+      "served_by_region": "ENAM",
+      "served_by_colo": "MIA",
+      "served_by_primary": true,
+      "timings": {
+        "sql_duration_ms": 0.0942
+      },
+      "duration": 0.0942,
+      "changes": 0,
+      "last_row_id": 0,
+      "changed_db": false,
+      "size_after": 110592,
+      "rows_read": 34,
+      "rows_written": 0,
+      "total_attempts": 1
+    }
+  }
+]

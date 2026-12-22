@@ -14,16 +14,26 @@ Cada fonte tem finalidade distinta — não substituem umas às outras:
 
 | Fonte | Finalidade |
 |---|---|
-| Código executado | Demonstra o que está efetivamente implementado |
-| Git | Demonstra histórico, alterações e estado versionado |
+| `docs/OPERACAO_REAL_DOCERIA.md` | Referência funcional da operação real — prevalece sobre qualquer implementação ou decisão técnica |
+| `docs/MAPA_PROCESSOS_OPERACIONAIS.md` | Sequência, limites e dependências dos processos P1–P20 |
+| `docs/CONFRONTO_PROJETO_SISTEMA.md` | Diagnósticos confrontados e decisões funcionais aprovadas por processo |
 | `docs/DECISOES_ARQUITETURA_ESTOQUE_LOTES.md` | Autoridade sobre decisões arquiteturais aprovadas |
-| `docs/PLANO_EXECUTIVO_IMPLEMENTACAO.md` | Autoridade sobre etapas, prioridades e progresso planejado |
+| `docs/DIAGNOSTICO_E_RECUPERACAO.md` | Metodologia de execução, matriz de requisitos, contradições e plano F0–F6 |
+| `docs/HISTORICO_PROJETO.md` | Registro cronológico de decisões, aprovações e atividades |
 | `docs/HANDOFF.md` | Estado de trabalho para continuidade entre sessões |
 | `docs/CURRENT_STATE.md` | Estado atual do sistema |
-| Demais docs em `docs/` | Referência técnica e operacional |
+| `docs/CHANGELOG.md` | Entregas concluídas |
+| Código executado | Demonstra o que está efetivamente implementado |
+| Git | Demonstra histórico, alterações e estado versionado |
 | Testes e auditorias | Evidências de comportamento e validação |
 
-Uma implementação existente não altera automaticamente uma decisão aprovada. Divergência entre código e decisão aprovada deve ser identificada e tratada pelo processo de decisão — não ignorada nem resolvida unilateralmente.
+Uma implementação existente não altera automaticamente uma decisão aprovada. Divergência entre código e decisão aprovada deve ser tratada pelo processo de decisão — não ignorada nem resolvida unilateralmente.
+
+## Fluxo de trabalho
+
+Para cada processo do mapa: **Confrontar → Diagnosticar → Testar → Relatar → Aprovar → Implementar → Validar → Próximo processo.**
+
+Consultar o capítulo correspondente em `docs/CONFRONTO_PROJETO_SISTEMA.md` antes de iniciar qualquer confronto ou decisão. Consultar a Skill aplicável antes de atividades técnicas especializadas.
 
 ## Escopo e autonomia
 
@@ -43,6 +53,8 @@ Manter decisões e melhorias anteriormente aprovadas. Não substituir soluções
 
 Antes de qualquer alteração significativa: compreender o fluxo afetado, dependências, serviços, APIs, dados, efeitos colaterais e testes relacionados. Automatizar implementação e testes sempre que possível.
 
+Existência de código não é prova de funcionamento. Distinguir sempre: código existente, teste técnico aprovado (TT) e validação funcional confirmada (VF-S, VF-P).
+
 ## Bloqueios
 
 Se uma abordagem falhar, diagnosticar a causa e realizar no máximo uma recuperação tecnicamente justificada. Se o bloqueio persistir, informar a causa com clareza e interromper — não tentar indefinidamente.
@@ -59,6 +71,9 @@ O nível de validação deve ser proporcional à natureza da tarefa:
 
 - Nunca alterar D1 de produção em testes.
 - Nunca fazer commit, push, deploy ou rollback sem autorização explícita. Preparar e revisar alterações não autoriza executá-las.
+- Autorização para implementar não autoriza commit. Autorização para commit não autoriza push. Autorização para push não autoriza deploy. Cada operação requer autorização explícita e específica.
+- Nunca usar `git add .` ou `git add -A`. Preparar somente os arquivos da lista exata previamente autorizada.
+- Conferir `git status` e diffs existentes antes de qualquer operação Git. Não sobrescrever, descartar ou modificar alterações preexistentes sem autorização específica.
 - Staging antes de produção.
 - Não habilitar `centralWrite` global sem gate explícito.
 - Não salvar secrets no repositório.
@@ -71,8 +86,8 @@ Atualizar somente quando houver informação relevante a registrar:
 - `docs/HANDOFF.md` — quando o estado de trabalho mudar de forma que afete a próxima sessão.
 - `docs/CURRENT_STATE.md` — quando o estado do sistema mudar.
 - `docs/CHANGELOG.md` — quando houver entrega concluída.
-- `docs/PLANO_EXECUTIVO_IMPLEMENTACAO.md` — quando houver mudança efetiva em etapas ou planejamento.
-- `docs/DECISOES_ARQUITETURA_ESTOQUE_LOTES.md` — quando houver nova decisão aprovada.
+- `docs/CONFRONTO_PROJETO_SISTEMA.md` — quando houver diagnóstico, decisão funcional ou resultado de teste a registrar.
+- `docs/HISTORICO_PROJETO.md` — quando houver evento relevante para a cronologia do projeto.
 
 Não criar atualizações artificiais apenas para cumprir rotina.
 
@@ -87,7 +102,7 @@ Ao receber `/handoff` ou "faça o handoff":
 - Identificar mudanças e testes
 - Atualizar CURRENT_STATE
 - Atualizar CHANGELOG
-- Atualizar PLANO_EXECUTIVO_IMPLEMENTACAO e DECISOES se necessário
+- Atualizar CONFRONTO_PROJETO_SISTEMA e HISTORICO_PROJETO se necessário
 - Sobrescrever HANDOFF com estado acionável
 - Validar consistência
 - Nunca incluir secrets

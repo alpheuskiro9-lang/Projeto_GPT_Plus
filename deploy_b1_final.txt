@@ -1,0 +1,17 @@
+
+ ⛅️ wrangler 4.168.0 (update available 4.176.0)
+───────────────────────────────────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mWarning: Your working directory is a git repo and has uncommitted changes[0m
+
+  To silence this warning, pass in --commit-dirty=true
+
+
+✨ Compiled Worker successfully
+Uploading... (86/86)
+✨ Success! Uploaded 0 files (86 already uploaded) (0.29 sec)
+
+✨ Uploading _headers
+✨ Uploading Functions bundle
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://2db6f625.oba-doceria-gestao-p4-staging.pages.dev
+✨ Deployment alias URL: https://feature-b1-edicao.oba-doceria-gestao-p4-staging.pages.dev
